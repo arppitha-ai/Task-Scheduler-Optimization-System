@@ -1,0 +1,20 @@
+TASK SCHEDULER OPTIMIZATION REPORT
+========================================
+
+EXECUTION TIMELINE
+
+T1 | Resource: R1 | Start: 0 | End: 4 | Deadline: 24 | ON TIME
+T4 | Resource: R1 | Start: 4 | End: 12 | Deadline: 40 | ON TIME
+T2 | Resource: R2 | Start: 12 | End: 18 | Deadline: 32 | ON TIME
+T3 | Resource: R1 | Start: 18 | End: 20 | Deadline: 20 | ON TIME
+T5 | Resource: R1 | Start: 20 | End: 23 | Deadline: 36 | ON TIME
+T6 | Resource: R2 | Start: 23 | End: 28 | Deadline: 48 | ON TIME
+
+PERFORMANCE REPORT
+
+Total Tasks      : 6
+On-Time Tasks    : 6
+Missed Tasks     : 0
+Success Rate     : 100.00%
+Average Priority : 3.67
+Total Work Hours : 28
